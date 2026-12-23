@@ -1,9 +1,9 @@
 {
-  "lastDeploy": "2026-12-22T13:36:54Z",
-  "dateFr":     "22/12/2026 à 13h36 UTC",
+  "lastDeploy": "2026-12-23T13:13:36Z",
+  "dateFr":     "23/12/2026 à 13h13 UTC",
   "trigger":    "schedule",
   "reason":     "Déploiement automatique quotidien",
-  "runId":      "51071290683",
+  "runId":      "51340955862",
   "status":     "success",
   "branch":     "master",
   "site":       "https://apprenix.xyz"
